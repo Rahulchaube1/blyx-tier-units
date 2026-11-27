@@ -1,0 +1,12 @@
+{
+  "tier_units": {
+    "prefix": "tier_units",
+    "body": "tier_units(${1:quantity}, ${2:lower}, ${3:upper})",
+    "description": "Tier Units \u00b7 Count units charged inside one progressive pricing tier with excluded lower and included upper cumulative boundaries."
+  },
+  "Import tier_units": {
+    "prefix": "use_tier_units",
+    "body": "use vendor::tier_units::tier_units;",
+    "description": "Import the installed Tier Units module"
+  }
+}
